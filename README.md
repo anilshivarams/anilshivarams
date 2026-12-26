@@ -1,12 +1,13 @@
-### Cloud, DevSecOps & Governed Agentic Platforms
+### Cloud, DevSecOps & Enterprise AI Platform Engineering
 
-Head of Cloud & DevSecOps focused on multi-cloud platform architecture, security governance, reliability, and operating AI agents with production-grade controls.
+Head of Cloud & DevSecOps focused on multi-cloud platform architecture, Zero Trust security governance, Cloud FinOps, ISO/IEC 42001 AI governance, ITIL 4 operational discipline, and governed enterprise AI adoption.
 
 #### Focus Areas
-- **Multi-Cloud Platform Engineering:** Enterprise landing zones, Kubernetes platform operations, IaC standards, and resilience across Azure (primary), GCP, Huawei Cloud, and hybrid environments.
-- **DevSecOps & Security Governance:** Policy-as-code (Azure Policy and Terraform), workload identity, least-privilege IAM, zero-trust networking, and automated compliance gates.
-- **Cloud FinOps:** Cost allocation discipline, unit economics, commitment governance, and SLO-safe optimization.
-- **Governed Agentic Operations:** Role contracts, human-in-the-loop approval tiers, independent quality and security review gates, secret isolation, and cost/usage guardrails for human + AI agent teams.
+- **Enterprise Cloud & AI Platforms:** Landing zones, private-first networking, Kubernetes platform operations, Terraform IaC standards, and governed AI Gateways across Azure (primary), GCP, Huawei Cloud, and hybrid environments.
+- **DevSecOps & Policy-as-Code:** Azure Policy, Terraform guardrails, Managed Identity and workload identity, least-privilege access control, zero-trust networking, and automated CI compliance gates.
+- **Cloud & AI FinOps:** Token-level cost allocation, PTU vs PAYG unit economics, budget hard-caps, commitment governance, and SLO-safe optimization.
+- **AI Governance & Engineering Enablement:** ISO/IEC 42001 control alignment, ITIL 4 change and incident governance, GitHub Copilot enterprise guardrails, and human-in-the-loop agent operating models.
 
-#### Featured Repository
+#### Featured Repositories
+- **[azure-enterprise-ai-landing-zone](https://github.com/anilshivarams/azure-enterprise-ai-landing-zone)**: Clean-room reference implementation of a Zero Trust Azure AI Landing Zone and APIM AI Gateway with Terraform, Azure Policy-as-Code, ISO/IEC 42001 and ITIL 4 control mapping, GitHub Copilot guardrails, Python token-level FinOps chargeback, and GitHub Actions CI.
 - **[human-agent-operating-model](https://github.com/anilshivarams/human-agent-operating-model)**: Reference operating model, approval gates, quality evaluation rubric, and multi-cloud FinOps and security playbooks for running a governed team of AI agents.
